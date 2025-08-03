@@ -1,0 +1,363 @@
+.frontPT {
+  display: flex;
+  flex-direction: column;
+  height: 756px;
+}
+.PTHeader {
+  width: 998px;
+  height: 60px;
+  display: flex;
+
+  border: #000 solid 1px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.logoContainer {
+  width: 66px;
+  height: 60px;
+  background-color: #bfbfbf;
+
+  align-content: center;
+  justify-content: center;
+}
+
+.PTName {
+  border-right: #000 solid 1px;
+}
+.PTnameHeader {
+  width: 472px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+.PTnameContainer {
+  width: 472px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTWorkShift {
+  border-right: #000 solid 1px;
+}
+.WSContainerHeader {
+  width: 180px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+.WSContainer {
+  width: 180px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTDate {
+  width: 280px;
+  height: 60px;
+  display: flex;
+  flex-direction: column;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTDateHeader {
+  display: flex;
+}
+
+.PTDay {
+  width: 140px;
+  height: 30px;
+}
+
+.PTDayWeek {
+  width: 140px;
+  height: 30px;
+}
+
+.PT_WorkPlanification {
+  width: 998px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: #000 solid 1px;
+  border-bottom: none;
+  margin-bottom: 8px;
+}
+
+.WPHeader {
+  width: 998px;
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: #b4c6e7;
+
+  align-content: center;
+}
+
+.itemsList {
+  height: 60px;
+  width: 76px;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-left: #000 solid 1px;
+
+  font-family: "Times New Roman", Times, serif;
+  font-size: 75%;
+  font-weight: 700;
+}
+
+.WPItem1 {
+  width: 66px;
+  border-left: none;
+}
+
+.WPItem2 {
+  width: 208px;
+}
+
+.WPItem6,
+.WPItem9,
+.WPItem10,
+.WPItem11 {
+  width: 53px;
+}
+
+.WPItem7,
+.WPItem8 {
+  width: 68px;
+}
+
+.WPBody {
+  width: 998px;
+
+  border-bottom: #000 solid 1px;
+  border-bottom: none;
+}
+
+.WPBodyLine {
+  display: flex;
+  height: 20px;
+  border-bottom: #000 solid 1px;
+}
+
+.WPBodyLine > .itemsList {
+  height: 20px;
+}
+
+.WPBodyLine > .WPItem1,
+.WPBodyLine > .WPItem2 {
+  background-color: #f8cbad;
+}
+
+.WPBodyLineTotal > .WPItem1,
+.WPBodyLineTotal > .WPItem2 {
+  background-color: white;
+}
+
+.WPItem14,
+.WPItem16,
+.WPItem18 {
+  width: 190px;
+  border-left: none;
+}
+
+.WPItem15,
+.WPItem17,
+.WPItem19 {
+  width: 143px;
+}
+
+.WPBodyLineAuthority {
+  height: 38px;
+}
+
+.WPItem20,
+.WPItem21,
+.WPItem22 {
+  width: 333px;
+  height: 38px;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+  padding: 0 5px;
+  border-left: none;
+}
+
+.PT_DataCollection {
+  width: 998px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: #000 solid 1px;
+  border-bottom: none;
+  margin-bottom: 8px;
+}
+.DCHeader {
+  width: 998px;
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: #b4c6e7;
+
+  align-content: center;
+}
+.DCItem1,
+.DCItem2 {
+  width: 66px;
+}
+.DCItem1 {
+  border-left: none;
+}
+.DCItem3 {
+  width: 136px;
+}
+.DCItem7 {
+  width: 53px;
+}
+.DCItem10 {
+  width: 110px;
+}
+.DCItem10a,
+.DCItem10b {
+  width: 54.5px;
+}
+.DCItem11 {
+  width: 223px;
+}
+.DCBody {
+  width: 998px;
+
+  border-bottom: #000 solid 1px;
+  border-bottom: none;
+}
+
+.DCBodyLine {
+  display: flex;
+  height: 20px;
+  border-bottom: #000 solid 1px;
+}
+.DCBodyLine > .itemsList {
+  height: 20px;
+}
+.PT_wasteShrinkage {
+  width: 998px;
+  height: 100px;
+
+  border: #000 solid 1px;
+
+  margin-top: 8px;
+  margin-bottom: 8px;
+
+  font-family: "Times New Roman", Times, serif;
+  font-size: 100%;
+  font-weight: 700;
+}
+.PT_footer {
+  width: 998px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.PT_costSheet {
+  width: 435px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: #000 solid 1px;
+  border-bottom: none;
+}
+.PT_observations {
+  width: 435px;
+  height: 100px;
+
+  border: #000 solid 1px;
+
+  margin-top: 8px;
+  margin-bottom: 8px;
+
+  font-family: "Times New Roman", Times, serif;
+  font-size: 75%;
+  font-weight: 700;
+}
+.CSTitle {
+  height: 20px;
+
+  border-bottom: #000 solid 1px;
+  background-color: #b4c6e7;
+
+  align-content: center;
+
+  font-family: "Times New Roman", Times, serif;
+  font-size: 75%;
+  font-weight: 700;
+}
+.CSHeader {
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: #b4c6e7;
+
+  align-content: center;
+}
+.CSItem1 {
+  border-left: none;
+  width: 120px;
+}
+
+.CSBody {
+  width: 435px;
+
+  border-bottom: #000 solid 1px;
+  border-bottom: none;
+}
+
+.CSBodyLine {
+  display: flex;
+  height: 20px;
+  border-bottom: #000 solid 1px;
+}
+.CSBodyLine > .itemsList {
+  height: 20px;
+}
+.CSBodyLine > .CSItem1,
+.CSBodyLine > .CSItem2 {
+  background-color: #f8cbad;
+}
+
+.backPT {
+  display: flex;
+  flex-direction: column;
+}

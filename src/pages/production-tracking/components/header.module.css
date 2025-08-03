@@ -1,0 +1,7 @@
+.PTHeader {
+  display: flex;
+
+  border: #000 solid 1px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}

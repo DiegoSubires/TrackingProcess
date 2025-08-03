@@ -1,0 +1,17 @@
+.frontPT {
+  height: 756px;
+}
+
+.PT_WorkPlanification {
+  width: 998px;
+  border: #000 solid 1px;
+  border-bottom: none;
+  margin-bottom: 8px;
+}
+
+.PT_DataCollection {
+  width: 998px;
+  border: #000 solid 1px;
+  border-bottom: none;
+  margin-bottom: 8px;
+}

@@ -1,0 +1,31 @@
+.WPHeader {
+  width: 998px;
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: var(--primary_color);
+
+  align-content: center;
+}
+
+.DCHeader {
+  width: 998px;
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: var(--primary_color);
+
+  align-content: center;
+}
+
+.CSHeader {
+  height: 60px;
+  display: flex;
+
+  border-bottom: #000 solid 1px;
+  background-color: var(--primary_color);
+
+  align-content: center;
+}

@@ -1,0 +1,78 @@
+.logoContainer {
+  width: 66px;
+  height: 60px;
+  background-color: #bfbfbf;
+
+  align-content: center;
+  justify-content: center;
+}
+
+.PTName {
+  border-right: #000 solid 1px;
+}
+.PTnameHeader {
+  width: 472px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+.PTnameContainer {
+  width: 472px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTWorkShift {
+  border-right: #000 solid 1px;
+}
+.WSContainerHeader {
+  width: 180px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+.WSContainer {
+  width: 180px;
+  height: 30px;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTDate {
+  width: 280px;
+  height: 60px;
+  display: flex;
+  flex-direction: column;
+
+  background-color: #bfbfbf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10;
+  font-weight: 700;
+  align-content: center;
+}
+
+.PTDateHeader {
+  display: flex;
+}
+
+.PTDay {
+  width: 140px;
+  height: 30px;
+}
