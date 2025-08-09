@@ -161,11 +161,53 @@ export const FrontSheet: React.FC = () => {
     }
   };
 
-  const totalsNewWPItem = (arr: WPItem[]) =>
+  const totalsQuantityNewWPItem = (arr: WPItem[]) =>
     arr
       .map((el) => (el && el != null && el != undefined ? el.quantity : 0))
       .filter((el) => typeof el == "number")
       .reduce((acc, curr) => acc + curr, 0);
+
+  const averagePersonNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) => (el && el != null && el != undefined ? el.pax : 0))
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+  const totalsProcessTimeNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) => (el && el != null && el != undefined ? el.timeProcess : 0))
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+
+  const totalsMountingCleaningTimeNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) =>
+        el && el != null && el != undefined ? el.mountingCleaningTime : 0
+      )
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+
+  const totalsTimeNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) => (el && el != null && el != undefined ? el.totalTime : 0))
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+
+  const totalsKilogramsNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) => (el && el != null && el != undefined ? el.kilograms : 0))
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+
+  const totalsTrolleysNewWPItem = (arr: WPItem[]) =>
+    arr
+      .map((el) => (el && el != null && el != undefined ? el.trolley : 0))
+      .filter((el) => typeof el == "number")
+      .reduce((acc, curr) => acc + curr, 0);
+
+  const handleClick = () => {
+    console.log(newWPItem);
+    //navigator.clipboard.writeText(JSON.stringify(newWPItem, undefined, 2))}
+  };
 
   return (
     <>
@@ -174,7 +216,9 @@ export const FrontSheet: React.FC = () => {
           type="design1"
           PTName="OBRADOR DE EMPANADO"
           shift="MAÑANA"
-          Date="28/06/2025"
+          Date={new Date()}
+          WeekDay={new Date()}
+          onClick={handleClick}
         />
 
         <div className={classes.PT_WorkPlanification}>
@@ -398,7 +442,15 @@ export const FrontSheet: React.FC = () => {
               key={12}
               onChange={handleRowBodyChange}
               ref={pushRef}
-              totalQuantity={totalsNewWPItem(newWPItem)}
+              totalQuantity={totalsQuantityNewWPItem(newWPItem)}
+              averagePax={averagePersonNewWPItem(newWPItem)}
+              totalProcessTime={totalsProcessTimeNewWPItem(newWPItem)}
+              totalMountingCleaningTime={totalsMountingCleaningTimeNewWPItem(
+                newWPItem
+              )}
+              totalTime={totalsTimeNewWPItem(newWPItem)}
+              totalKilograms={totalsKilogramsNewWPItem(newWPItem)}
+              totalTrolleys={totalsTrolleysNewWPItem(newWPItem)}
             />
             <RowBody
               score="WP"
@@ -414,6 +466,8 @@ export const FrontSheet: React.FC = () => {
               key={13}
               onChange={handleRowBodyChange}
               ref={pushRef}
+              startTime="8:00"
+              hourDate={new Date(new Date().setHours(7, 0))}
             />
             <RowBody
               score="WP"

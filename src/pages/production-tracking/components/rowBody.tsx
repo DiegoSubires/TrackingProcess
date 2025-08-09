@@ -4,6 +4,7 @@ import { CellItem } from "./cellItem";
 import { CellItemEsp } from "./cellItemEsp";
 import { CellItemInput } from "./cellItemInput";
 import classes from "./rowBody.module.css";
+import { HORA } from "../api/TimeFunctions";
 
 interface WPItem {
   code: string;
@@ -45,6 +46,9 @@ interface Props {
   totalTime?: number;
   totalKilograms?: number;
   totalTrolleys?: number;
+  startTime?: string;
+  endTime?: string;
+  hourDate?: Date;
 }
 
 export const RowBody: React.FC<Props> = (props) => {
@@ -72,6 +76,9 @@ export const RowBody: React.FC<Props> = (props) => {
     totalTime,
     totalKilograms,
     totalTrolleys,
+    startTime,
+    endTime,
+    hourDate,
   } = props;
 
   return design == "design1" &&
@@ -257,7 +264,7 @@ export const RowBody: React.FC<Props> = (props) => {
         clsDesign={design}
         content={totalMountingCleaningTime?.toString()}
       />
-      <CellItemInput
+      <CellItem
         clsOrder="WPItem9"
         clsName="WPTotalTime"
         clsDesign={design}
@@ -267,13 +274,17 @@ export const RowBody: React.FC<Props> = (props) => {
         clsOrder="WPItem10"
         clsName="WPKilogram"
         clsDesign={design}
-        content={totalKilograms?.toString()}
+        content={totalKilograms?.toLocaleString("es", {
+          maximumFractionDigits: 1,
+        })}
       />
       <CellItem
         clsOrder="WPItem11"
         clsName="WPTrolley"
         clsDesign={design}
-        content={totalTrolleys?.toString()}
+        content={totalTrolleys?.toLocaleString("es", {
+          maximumFractionDigits: 2,
+        })}
       />
       <CellItem
         clsOrder="WPItem12a"
@@ -306,13 +317,13 @@ export const RowBody: React.FC<Props> = (props) => {
         clsOrder="WPItem16"
         clsName="WPFinishText"
         clsDesign={design}
-        content="Hora de fin prevista:"
+        content={startTime}
       />
       <CellItem
         clsOrder="WPItem17"
         clsName="WPFinishTime"
         clsDesign={design}
-        content="7:30"
+        content={endTime}
       />
       <CellItem
         clsOrder="WPItem18"
@@ -324,6 +335,7 @@ export const RowBody: React.FC<Props> = (props) => {
         clsOrder="WPItem19"
         clsName="WPDiferenceTime"
         clsDesign={design}
+        content={hourDate ? HORA(hourDate) : ""}
       />
     </div>
   ) : design == "design1" &&
